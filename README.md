@@ -6,24 +6,20 @@ A self-built domain environment simulating real enterprise help desk and sysadmi
 ---
 
 ## Architecture
-┌─────────────────────────────────────────┐
-│              VirtualBox Host            │
-│                                         │
-│  ┌─────────────────┐  ┌──────────────┐  │
-│  │  Windows Server │  │  Windows 10  │  │
-│  │      2022       │  │    Client    │  │
-│  │                 │  │              │  │
-│  │  Domain         │  │  Joined to   │  │
-│  │  Controller     │◄─┤  lab.local   │  │
-│  │  (lab.local)    │  │              │  │
-│  │                 │  │              │  │
-│  │  AD DS          │  │  Standard    │  │
-│  │  DNS            │  │  User        │  │
-│  │  DHCP           │  │  Account     │  │
-│  └─────────────────┘  └──────────────┘  │
-│         Internal Network (NAT)          │
-└─────────────────────────────────────────┘
 
+```
+VirtualBox Host
+│
+├── Windows Server 2022 (Domain Controller)
+│       - AD DS
+│       - DNS
+│       - DHCP
+│       - Domain: lab.local
+│
+└── Windows 10 Client
+        - Joined to lab.local
+        - Standard User Account
+```
 ---
 
 ## Environment
