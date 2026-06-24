@@ -55,10 +55,10 @@ VirtualBox Host
 
 ### Help Desk Scenario Practice
 Simulated and resolved the following real-world tickets:
-- Domain join failures — diagnosed via `ipconfig /all` and DNS configuration
-- Locked user accounts — resolved via ADUC and `Unlock-ADAccount`
-- DNS resolution errors — traced and fixed using `nslookup` and DNS Manager
-- GPO not applying — diagnosed using `gpresult /r` and `gpupdate /force`
+- Domain join failures - diagnosed via `ipconfig /all` and DNS configuration
+- Locked user accounts - resolved via ADUC and `Unlock-ADAccount`
+- DNS resolution errors - traced and fixed using `nslookup` and DNS Manager
+- GPO not applying - diagnosed using `gpresult /r` and `gpupdate /force`
 - User cannot access network drive — resolved via GPO scope and OU membership
 
 ---
