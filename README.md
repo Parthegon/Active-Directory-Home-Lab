@@ -101,7 +101,7 @@ Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LockedOut
 
 ## Key Concepts Learned
 
-- How Active Directory domain structure works (Forest → Domain → OU → User)
+- How Active Directory domain structure works (Forest -> Domain -> OU -> User)
 - How DNS underpins AD authentication and why DNS errors break domain joins
 - How GPOs are applied, inherited, and overridden across OUs
 - How PowerShell cmdlets map to GUI actions in ADUC
@@ -117,5 +117,5 @@ Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LockedOut
 
 ## Author
 
-**Michael Guo** — Computer Science Co-op Student, Toronto Metropolitan University  
+**Michael Guo** - Computer Science Co-op Student, Toronto Metropolitan University  
 [LinkedIn](https://www.linkedin.com/in/michael-guo7/) · [Email](mailto:m1guo@torontomu.ca)
