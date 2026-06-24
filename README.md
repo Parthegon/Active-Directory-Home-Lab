@@ -118,4 +118,4 @@ Search-ADAccount -LockedOut | Select-Object Name, SamAccountName, LockedOut
 ## Author
 
 **Michael Guo** — Computer Science Co-op Student, Toronto Metropolitan University  
-[LinkedIn](https://linkedin.com/in/michael-guo) · [Email](mailto:m1guo@torontomu.ca)
+[LinkedIn](https://www.linkedin.com/in/michael-guo7/) · [Email](mailto:m1guo@torontomu.ca)
